@@ -1,0 +1,12 @@
+{
+  "name": "medusa-store-starter2",
+  "version": "0.0.0",
+  "description": "Medusa Store Starter Workspace",
+  "private": true,
+  "workspaces": [
+    "storefront",
+    "e2e"
+  ],
+  "scripts": {},
+  "devDependencies": {}
+}
